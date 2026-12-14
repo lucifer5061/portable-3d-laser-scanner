@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this project or its data, please cite the associated thesis."
+title: "Design and Implementation of a Portable 3D Laser Scanning System with RGB Fusion"
+abstract: >-
+  A portable, low-cost 3D laser scanning system that fuses a vertically mounted
+  2D LiDAR on a motorized rotating stage with encoder feedback and RGB cameras.
+  The project includes a ROS 2 acquisition pipeline, a Gazebo Harmonic digital
+  twin, Open3D and MATLAB surface reconstruction, and Revit-based scan-to-BIM
+  modelling of an indoor laboratory.
+authors:
+  - family-names: "Hashmi"
+    given-names: "Syed Muhammad Shaheer"
+    affiliation: "NED University of Engineering and Technology"
+  - family-names: "Zafar"
+    given-names: "Arham"
+    affiliation: "NED University of Engineering and Technology"
+  - family-names: "Zulfiqar"
+    given-names: "Syed Ahmed"
+    affiliation: "NED University of Engineering and Technology"
+  - family-names: "Zaheer"
+    given-names: "Ahmed"
+    affiliation: "NED University of Engineering and Technology"
+type: software
+version: "1.0.0"
+date-released: "2026-05-25"
+license: MIT
+keywords:
+  - 3D laser scanning
+  - LiDAR
+  - point cloud
+  - RGB fusion
+  - ROS 2
+  - Gazebo
+  - Open3D
+  - scan-to-BIM
+  - Revit

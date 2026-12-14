@@ -1,0 +1,12 @@
+feature,Hokuyo UTM-30LX,RPLIDAR A1
+Class,Industrial 2D LiDAR,Entry-level 2D LiDAR
+Detection range,0.1-30 m,0.15-12 m
+Field of view,270 deg,360 deg
+Accuracy,+/-30 mm (0.1-10 m),Distance-dependent lower accuracy
+Scan time,25 ms,Speed-dependent
+Measurement stability,High,Lower at varying speeds
+Output quality,Dense and consistent,Lower density and consistency
+Suitability for 3D,High,Moderate
+Typical application,Surveying/inspection/mapping,Basic mapping/obstacle detection
+Cost,High,Low
+Used in,Design specification,Deployed prototype

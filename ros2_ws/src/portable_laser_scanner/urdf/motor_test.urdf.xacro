@@ -1,0 +1,66 @@
+<?xml version="1.0"?>
+<!--
+  Minimal motor test rig from the FYDP appendix: a base box and a rotating bar
+  driven about Z. Useful for checking joint control, encoder simulation and
+  TF before assembling the full scanner model.
+-->
+<robot name="motor_test" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <material name="wood">
+    <color rgba="0.70 0.50 0.30 1.0"/>
+  </material>
+  <material name="white">
+    <color rgba="1.0 1.0 1.0 1.0"/>
+  </material>
+
+  <link name="base_link">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.25 0.25 0.20"/>
+      </geometry>
+      <material name="wood"/>
+    </visual>
+    <inertial>
+      <origin xyz="0 0 0"/>
+      <mass value="3.0"/>
+      <inertia ixx="0.03" ixy="0" ixz="0" iyy="0.03" iyz="0" izz="0.03"/>
+    </inertial>
+  </link>
+
+  <link name="bar_link">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.57912 0.10795 0.01905"/>
+      </geometry>
+      <material name="white"/>
+    </visual>
+    <inertial>
+      <origin xyz="0 0 0"/>
+      <mass value="1.0"/>
+      <inertia ixx="0.003" ixy="0" ixz="0" iyy="0.0015" iyz="0" izz="0.004"/>
+    </inertial>
+  </link>
+
+  <joint name="base_to_bar" type="revolute">
+    <parent link="base_link"/>
+    <child link="bar_link"/>
+    <origin xyz="0 0 0.15" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-3.14" upper="3.14" effort="10" velocity="1.0"/>
+  </joint>
+
+  <gazebo>
+    <plugin filename="gz-sim-joint-controller-system"
+            name="gz::sim::systems::JointController">
+      <joint_name>base_to_bar</joint_name>
+      <topic>/model/motor_test_robot/joint/base_to_bar/cmd_vel</topic>
+    </plugin>
+    <plugin filename="gz-sim-joint-state-publisher-system"
+            name="gz::sim::systems::JointStatePublisher">
+      <topic>/model/motor_test_robot/joint_state</topic>
+    </plugin>
+  </gazebo>
+
+</robot>

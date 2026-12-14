@@ -1,0 +1,7 @@
+sensor,type,topic,rate_hz,resolution
+GPU LiDAR,gpu_lidar,/scan,10,"360 samples; 0.1-10 m; 0.01 m resolution"
+Right camera,camera,/camera_right/image_raw,30,"1280x720 RGB; 60 deg HFoV"
+Left camera,camera,/camera_left/image_raw,30,"1280x720 RGB; 60 deg HFoV"
+Top camera,camera,/camera_top/image_raw,30,"1280x720 RGB; 60 deg HFoV"
+Joint controller,joint controller,/model/motor_test_robot/joint/base_to_bar/cmd_vel,as commanded,std_msgs/Float64
+Joint state,joint state publisher,/model/motor_test_robot/joint_state,simulation step,sensor_msgs/JointState

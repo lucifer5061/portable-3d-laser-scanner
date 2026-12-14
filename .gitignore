@@ -1,0 +1,44 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# --- ROS 2 / colcon ---
+install/
+log/
+*.bag
+*.mcap/
+
+# --- Arduino ---
+*.hex
+*.elf
+*.bin
+build/
+
+# --- Point-cloud data (too large for a code repository) ---
+*.pcd
+*.ply
+*.las
+*.laz
+*.e57
+!docs/examples/**/*.pcd
+!docs/examples/**/*.ply
+
+# --- Editors / OS ---
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# --- MATLAB ---
+*.asv
+*.mex*
+slprj/

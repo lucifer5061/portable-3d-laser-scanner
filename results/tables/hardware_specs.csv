@@ -1,0 +1,36 @@
+subsystem,parameter,value,unit
+Motor,Model,36-36ZY-1280,-
+Motor,Gear reduction,369:1,ratio
+Motor,Rated voltage,12,V
+Motor,No-load speed,21,RPM
+Motor,Rated speed,17,RPM
+Motor,Rated torque,64,kg-cm
+Motor,Stall torque,150,kg-cm
+Motor,Rated power,36,W
+Motor,Stall current,11,A
+Motor,Encoder,12,PPR
+Motor,Output counts per revolution,4428,counts/rev
+Motor,Angular resolution,0.081,deg/count
+Driver,Model,BTS7960,-
+Driver,Motor supply,6-27,V
+Driver,Peak current,43,A
+Driver,Logic voltage,5,V
+Controller,Model,Arduino Uno R3,-
+Controller,MCU,ATmega328P,-
+Controller,Serial baud,9600,bps
+LiDAR (deployed),Model,RPLIDAR A1,-
+LiDAR (deployed),Field of view,360,deg
+LiDAR (deployed),Range,0.15-12,m
+LiDAR (deployed),Scan rate,10,Hz
+LiDAR (deployed),Baud,115200,bps
+LiDAR (design),Model,Hokuyo UTM-30LX,-
+LiDAR (design),Field of view,270,deg
+LiDAR (design),Range,0.1-30,m
+LiDAR (design),Accuracy,30,mm
+Camera,Model,Microsoft LifeCam HD-3000,-
+Camera,Native resolution,1280x720,pixels
+Camera,Frame rate (capture),10,FPS
+Camera,Field of view,68.5,deg
+Scanner,Sweep range,-85 to +85,deg
+Scanner,Z offset (hardware),0.18,m
+Scanner,Simulation Z offset,0.0,m
