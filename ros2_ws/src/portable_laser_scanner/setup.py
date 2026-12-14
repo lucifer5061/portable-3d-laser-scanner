@@ -21,7 +21,7 @@ setup(
     install_requires=["setuptools"],
     zip_safe=True,
     maintainer="Syed Ahmed Zulfiqar",
-    maintainer_email="you@example.com",
+    maintainer_email="syedahmed.zulfiqar@gmail.com",
     description="ROS 2 stack for a portable 3D laser scanner with RGB fusion",
     license="MIT",
     tests_require=["pytest"],

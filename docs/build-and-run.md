@@ -27,7 +27,7 @@ source /opt/ros/$ROS_DISTRO/setup.bash
 ## 2. Clone and build the workspace
 
 ```bash
-git clone https://github.com/<your-username>/portable-3d-laser-scanner.git
+git clone https://github.com/lucifer5061/portable-3d-laser-scanner.git
 cd portable-3d-laser-scanner/ros2_ws
 
 # Drivers used by the hardware pipeline

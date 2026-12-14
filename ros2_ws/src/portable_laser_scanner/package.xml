@@ -8,10 +8,15 @@
     scanner that fuses a rotating 2D LiDAR with encoder feedback and RGB cameras.
   </description>
 
-  <maintainer email="you@example.com">Syed Ahmed Zulfiqar</maintainer>
+  <maintainer email="syedahmed.zulfiqar@gmail.com">Syed Ahmed Zulfiqar</maintainer>
   <license>MIT</license>
 
-  <url type="website">https://github.com/&lt;your-username&gt;/portable-3d-laser-scanner</url>
+  <url type="website">https://github.com/lucifer5061/portable-3d-laser-scanner</url>
+
+  <author email="hashmi4502533@cloud.neduet.edu.pk">Syed Muhammad Shaheer Hashmi</author>
+  <author email="zafar4500543@cloud.neduet.edu.pk">Arham Zafar</author>
+  <author email="syedahmed.zulfiqar@gmail.com">Syed Ahmed Zulfiqar</author>
+  <author email="zaheer4503573@cloud.neduet.edu.pk">Ahmed Zaheer</author>
 
   <buildtool_depend>ament_python</buildtool_depend>
 

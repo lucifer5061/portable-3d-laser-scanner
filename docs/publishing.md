@@ -7,7 +7,7 @@ The folder is already a self-contained repository layout. The commands below cre
 ```bash
 cd portable-3d-laser-scanner
 git config user.name  "Syed Ahmed Zulfiqar"
-git config user.email "you@example.com"
+git config user.email "syedahmed.zulfiqar@gmail.com"
 ```
 
 Use the email associated with your GitHub account so the commit is attributed correctly.
@@ -37,7 +37,7 @@ gh repo create portable-3d-laser-scanner \
 Or manually:
 
 ```bash
-git remote add origin git@github.com:<your-username>/portable-3d-laser-scanner.git
+git remote add origin git@github.com:lucifer5061/portable-3d-laser-scanner.git
 git branch -M main
 git push -u origin main
 ```
@@ -104,7 +104,7 @@ Keep Open3D and Gazebo out of CI unless you need full integration tests; they ar
 
 ## 7. Before publishing
 
-- [ ] Replace `<your-username>` placeholders in `CITATION.cff` and `LICENSE-docs` if you add a repository URL.
+- [ ] Confirm no template placeholders remain (search for `example.com` and `your-username`).
 - [ ] Confirm you have permission to publish the thesis figures (they are credited to the authors; the thesis is © NED University).
 - [ ] Do **not** commit student ID scans, passports, transcripts, or other personal documents from the parent folder.
 - [ ] Do not commit large point-cloud datasets; link them from a release or an external archive.

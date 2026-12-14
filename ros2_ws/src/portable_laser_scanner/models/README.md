@@ -30,7 +30,7 @@ models/
   <sdf version="1.9">model.sdf</sdf>
   <author>
     <name>FYDP Group 06</name>
-    <email>you@example.com</email>
+    <email>syedahmed.zulfiqar@gmail.com</email>
   </author>
   <description>Autonomous Systems Lab environment</description>
 </model>
